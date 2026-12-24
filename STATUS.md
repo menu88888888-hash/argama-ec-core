@@ -88,3 +88,12 @@
 - Amazon Ads 12/1～15、7日帰属、10 ASIN、キャッシュ1065秒。ヤコB07VV1NF2M 179クリック/19購入/48644円/2724.51円（10.61%、5.60%）、極冷B0D6R61BRH 132/22/51608円/745.33円（16.67%、1.44%）、ブルーノB0FHW5TSB7 123/4/7628円/418.82円（3.25%、5.49%）。集計範囲/帰属差で因果判定不可、広告設定変更なし。
 - 大感謝祭公式終了12/24 01:59、12/23 21:00から公式ラスト5時間企画。取得TOPに大感謝祭あり、終了前の導線は維持。ブラウザ接続元コンテキスト不足、WindsorはAmazon Adsのみ。RMS/セラー内部、画像実物・容量、スマホ実機、最新利益・在庫・自然流入CVR、モール内部規約、食品現物は未確認。公開/価格/在庫/広告/課金変更なし。
 - 参照: https://item.rakuten.co.jp/argama/0647-000042/ ; https://item.rakuten.co.jp/argama/0647-000027/ ; https://item.rakuten.co.jp/argama/c/0000000100/ ; https://www.lakshimi.online/view/item/000000000161 ; https://item.rakuten.co.jp/argama/0647-001261/ ; https://www.sonomagardenfoods.jp/SHOP/bruno003x01.html ; https://www.caa.go.jp/policies/policy/representation/extravagant_advertisement ; https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/food_additive/ ; https://event.rakuten.co.jp/campaign/thanks/?scid=event_back_group
+
+
+## 大感謝祭終了後・Amazonヤコ公開確認（2026-12-24 JST）
+- 大感謝祭は公式日程どおり12/24 01:59終了。web取得のTOPは12/22版でエントリーリンクが残る一方、別経路TinyFishの当日取得版は12/24更新ランキング（12/17～23集計）を含み、取得本文/リンク一覧に大感謝祭なし。電子レンジ調理器・マスク導線を確認。終了導線の再制作・撤去提案は不要、スマホ実機/画像バナーは未確認。TOPランキング1/2/4位紅茶1/2/4箱、3位冷感200枚、5/6位ALSOK1/3個、7位AGB3本、8位黒マスク500枚。商品詳細のPC共通欄は12/8～14集計表示の取得版。実表示差かキャッシュ差かRMSで確認し、手動更新が必要な場合のみ実施候補。
+- Lakshimi公式単品は当日取得でSOLD OUT継続、Argama食品カテゴリの旧版は複数の売り切れ表示があるが各表示とSKUの対応を特定できない。Argama実在庫・仕入先卸在庫・注文可否は未確定。前日の採算/在庫課題を継続、変更なし。
+- Amazon B07VV1NF2M の公開詳細を別経路で初めて取得（日本語版）。工作用400g×4、合計1.6kg、レシピ/取説、ブランドArgama、陶土6位・評価4.3/135件（取得時点）。楽天0647-000680はMilkであり同一種類とは扱わない。Amazon仕様欄に焼成温度「160℃180℃」の区切り欠落、本文は子供にも安心と記載する一方、取得本文にトースター/電子レンジ温め不可や高温発煙発火の注意なし。メーカー公式FAQと照合し差替え候補：「温度調節ができるオーブンで160～180℃を守って焼成してください。オーブンレンジはオーブン機能のみ使用可能です。電子レンジの温め機能・トースターは使用できません。指定温度を超えると発煙・発火のおそれがあります。焼成は大人が行い、製品説明書に従ってください。」子供の対象年齢・コート剤同梱有無・商品個数/ユニット属性の定義は現物とセラー内部で照合。取得ページに配送先不可/おすすめ出品なしが出たが、配送先・ログイン条件が不明のため実際の販売停止と断定しない。まず購入可否確認。画像は取得できず、追加画像候補は安全条件と乾燥→焼成の手順、現物種類一致後に制作。
+- Amazon Ads 12/1～16、7日帰属、10 ASIN、キャッシュ84695秒。ヤコ192クリック/20購入/55907円/2909.25円（CVR10.42%、ACOS5.20%）、極冷139/24/55936円/783.87円（17.27%、1.40%）、ブルーノ123/4/7628円/418.82円（3.25%、5.49%）。集計範囲/帰属差あり、効果判定不可。広告変更なし。
+- ブラウザ接続元コンテキスト不足、WindsorはAmazon Adsのみ。公開情報は別経路で取得可能。RMS/セラー内部操作、実画像/容量、スマホ実機、実在庫、利益、自然流入CVR、内部規約詳細未確認。公開/価格/在庫/広告/契約変更なし。
+- 参照: https://www.rakuten.co.jp/argama/ ; https://event.rakuten.co.jp/campaign/thanks/ ; https://www.amazon.co.jp/dp/B07VV1NF2M?language=ja_JP ; https://www.yako.co.jp/YOKUARU.html ; https://sellercentral.amazon.co.jp/help/hub/reference/external/G200786710 ; https://www.lakshimi.online/view/item/000000000161
